@@ -1,0 +1,2414 @@
+/* ==========================================================
+   HOME PAGE
+========================================================== */
+
+/* ==========================================================
+   HERO SECTION
+========================================================== */
+
+.home-container {
+  width: 100%;
+  overflow: hidden;
+}
+
+.hero {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 100px 8%;
+  position: relative;
+  overflow: hidden;
+}
+
+/* ---------- Background Glow ---------- */
+
+.hero::before {
+  content: "";
+  position: absolute;
+  width: 450px;
+  height: 450px;
+  top: -180px;
+  left: -180px;
+
+  background: rgba(76, 201, 255, 0.18);
+  border-radius: 50%;
+  filter: blur(130px);
+
+  animation: float 6s ease-in-out infinite;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  width: 400px;
+  height: 400px;
+  bottom: -150px;
+  right: -150px;
+
+  background: rgba(47, 107, 255, 0.18);
+  border-radius: 50%;
+  filter: blur(120px);
+
+  animation: float 8s ease-in-out infinite;
+}
+
+/* ---------- Hero Content ---------- */
+
+.hero-content {
+  max-width: 900px;
+  z-index: 2;
+}
+
+/* ---------- Hero Heading ---------- */
+
+.hero h1 {
+  font-size: 5rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+
+  background: linear-gradient(135deg,
+      var(--primary),
+      var(--secondary));
+    background-clip: text;  
+  -webkit-background-clip: text;
+    color: transparent;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero h2 {
+  font-size: 2.8rem;
+  margin-bottom: 25px;
+  color: var(--text-primary);
+}
+
+.hero p {
+  max-width: 720px;
+  margin: auto;
+
+  font-size: 1.15rem;
+  line-height: 1.8;
+
+  color: var(--text-muted);
+}
+
+/* ---------- Hero Buttons ---------- */
+
+.hero-buttons {
+  margin-top: 45px;
+
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.hero-buttons button {
+  min-width: 180px;
+  padding: 16px 32px;
+}
+
+.hero-buttons .register-btn {
+  background: transparent;
+  border: 2px solid var(--primary);
+}
+
+.hero-buttons .register-btn:hover {
+  background: linear-gradient(135deg,
+      var(--primary),
+      var(--secondary));
+}
+
+/* ==========================================================
+   FEATURES SECTION
+========================================================== */
+
+.features {
+  padding: 110px 8%;
+}
+
+/* ---------- Section Title ---------- */
+
+.section-title {
+  text-align: center;
+  margin-bottom: 70px;
+}
+
+.section-title h2 {
+  font-size: 2.7rem;
+  margin-bottom: 15px;
+  color: var(--text-primary);
+}
+
+.section-title p {
+  color: var(--text-muted);
+  font-size: 1.1rem;
+}
+
+/* ---------- Grid ---------- */
+
+.feature-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(auto-fit, minmax(280px, 1fr));
+
+  gap: 30px;
+}
+
+/* ---------- Cards ---------- */
+
+.feature-card {
+  position: relative;
+
+  padding: 35px;
+
+  overflow: hidden;
+
+  border-radius: 22px;
+
+  background: rgba(255, 255, 255, .05);
+
+  border: 1px solid rgba(255, 255, 255, .08);
+
+  backdrop-filter: blur(20px);
+
+  transition: .35s;
+}
+
+.feature-card::before {
+  content: "";
+
+  position: absolute;
+
+  width: 160px;
+  height: 160px;
+
+  top: -80px;
+  right: -80px;
+
+  background: rgba(76, 201, 255, .15);
+
+  border-radius: 50%;
+
+  transition: .4s;
+}
+
+.feature-card:hover::before {
+  transform: scale(1.6);
+}
+
+.feature-card:hover {
+  transform: translateY(-10px);
+
+  border-color: var(--primary);
+
+  box-shadow:
+    0 20px 40px rgba(76, 201, 255, .15);
+}
+
+.feature-card h3 {
+  margin-bottom: 18px;
+  font-size: 1.35rem;
+  color: var(--text-primary);
+}
+
+.feature-card p {
+  line-height: 1.8;
+  color: var(--text-muted);
+}
+
+/* ==========================================================
+   ANIMATIONS
+========================================================== */
+
+@keyframes float {
+
+  0% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-25px);
+  }
+
+  100% {
+    transform: translateY(0);
+  }
+
+}
+/* ==========================================================
+                    ABOUT SECTION
+========================================================== */
+
+.about-section {
+  padding: 120px 8%;
+}
+
+.about-content {
+  max-width: 900px;
+  margin: 0 auto;
+
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+
+  text-align: center;
+}
+
+.about-content p {
+  font-size: 1.1rem;
+  line-height: 1.9;
+  color: var(--text-secondary);
+}
+
+/* ==========================================================
+                    CONTACT SECTION
+========================================================== */
+
+.contact-section {
+  padding: 120px 8%;
+}
+
+.contact-card {
+  max-width: 600px;
+  margin: 0 auto;
+
+  padding: 45px;
+
+  border-radius: 24px;
+
+  background: rgba(255,255,255,.05);
+
+  border: 1px solid rgba(255,255,255,.08);
+
+  backdrop-filter: blur(18px);
+
+  transition: .35s;
+}
+
+.contact-card:hover {
+
+  transform: translateY(-8px);
+
+  border-color: var(--primary);
+
+  box-shadow:
+    0 20px 45px rgba(76,201,255,.15);
+
+}
+
+.contact-card p {
+
+  padding: 15px 0;
+
+  font-size: 1.05rem;
+
+  color: var(--text-secondary);
+
+  border-bottom: 1px solid rgba(255,255,255,.08);
+
+}
+
+.contact-card p:last-child{
+  border-bottom:none;
+}
+
+/* ==========================================================
+                        FOOTER
+========================================================== */
+
+.footer{
+
+  margin-top:80px;
+
+  padding:30px;
+
+  text-align:center;
+
+  border-top:1px solid rgba(255,255,255,.08);
+
+}
+
+.footer p{
+
+  color:var(--text-muted);
+
+  letter-spacing:.5px;
+
+}
+
+/* ==========================================================
+                  SECTION ANIMATION
+========================================================== */
+
+.hero,
+.features,
+.about-section,
+.contact-section{
+
+  animation:fadeUp .8s ease;
+
+}
+
+@keyframes fadeUp{
+
+  from{
+
+    opacity:0;
+
+    transform:translateY(40px);
+
+  }
+
+  to{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+  }
+
+}
+
+/* ==========================================================
+                    RESPONSIVE
+========================================================== */
+
+@media (max-width:992px){
+
+.hero{
+
+padding:90px 6%;
+
+}
+
+.hero h1{
+
+font-size:64px;
+
+}
+
+.hero h2{
+
+font-size:34px;
+
+}
+
+.hero p{
+
+font-size:17px;
+
+}
+
+.section-title h2{
+
+font-size:36px;
+
+}
+
+}
+
+/* Tablet */
+
+@media (max-width:768px){
+
+.hero{
+
+min-height:85vh;
+
+padding:80px 25px;
+
+}
+
+.hero h1{
+
+font-size:52px;
+
+}
+
+.hero h2{
+
+font-size:28px;
+
+}
+
+.hero p{
+
+font-size:16px;
+
+}
+
+.hero-buttons{
+
+flex-direction:column;
+
+align-items:center;
+
+}
+
+.hero-buttons button{
+
+width:220px;
+
+}
+
+.features{
+
+padding:90px 25px;
+
+}
+
+.feature-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.about-section{
+
+padding:90px 25px;
+
+}
+
+.contact-section{
+
+padding:90px 25px;
+
+}
+
+.contact-card{
+
+padding:30px;
+
+}
+
+}
+
+/* Mobile */
+
+@media (max-width:480px){
+
+.hero h1{
+
+font-size:42px;
+
+}
+
+.hero h2{
+
+font-size:22px;
+
+}
+
+.hero p{
+
+font-size:15px;
+
+line-height:1.7;
+
+}
+
+.section-title h2{
+
+font-size:30px;
+
+}
+
+.section-title p{
+
+font-size:15px;
+
+}
+
+.feature-card{
+
+padding:28px;
+
+}
+
+.feature-card h3{
+
+font-size:20px;
+
+}
+
+.contact-card{
+
+padding:25px;
+
+}
+
+.contact-card p{
+
+font-size:15px;
+
+}
+
+.footer{
+
+padding:22px;
+
+}
+
+}
+/* ==========================================================
+                    LOGIN / AUTH PAGE
+========================================================== */
+
+.auth-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+    position: relative;
+    overflow: hidden;
+}
+
+/* ========= Background Glow ========= */
+
+.auth-container::before {
+    content: "";
+    position: absolute;
+    width: 350px;
+    height: 350px;
+    top: -120px;
+    left: -120px;
+    background: rgba(76, 201, 255, 0.18);
+    border-radius: 50%;
+    filter: blur(120px);
+}
+
+.auth-container::after {
+    content: "";
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    bottom: -120px;
+    right: -120px;
+    background: rgba(47, 107, 255, 0.18);
+    border-radius: 50%;
+    filter: blur(120px);
+}
+
+/* ==========================================================
+                        CARD
+========================================================== */
+
+.auth-card {
+
+    width: 100%;
+    max-width: 430px;
+
+    padding: 45px;
+
+    border-radius: 24px;
+
+    background: rgba(255,255,255,.05);
+
+    border: 1px solid rgba(255,255,255,.08);
+
+    backdrop-filter: blur(20px);
+
+    box-shadow: 0 20px 50px rgba(0,0,0,.35);
+
+    position: relative;
+    z-index: 10;
+}
+
+/* ==========================================================
+                        HEADER
+========================================================== */
+
+.auth-header{
+    text-align:center;
+    margin-bottom:35px;
+}
+
+.auth-header h1{
+
+    font-size:48px;
+
+    margin-bottom:12px;
+
+    background:linear-gradient(
+    135deg,
+    var(--primary),
+    var(--secondary));
+    background-clip: text;  
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+.auth-header p{
+
+    color:var(--text-muted);
+
+    font-size:16px;
+
+}
+
+/* ==========================================================
+                        INPUTS
+========================================================== */
+
+.input-group{
+
+    margin-bottom:22px;
+
+}
+
+.input-group label{
+
+    display:block;
+
+    margin-bottom:8px;
+
+    color:var(--text-primary);
+
+    font-weight:500;
+
+}
+
+.input-group input{
+
+    width:100%;
+
+    padding:15px 18px;
+
+    border-radius:14px;
+
+    border:1px solid rgba(255,255,255,.08);
+
+    background:rgba(255,255,255,.04);
+
+    color:white;
+
+    font-size:16px;
+
+    outline:none;
+
+    transition:.3s;
+
+}
+
+.input-group input::placeholder{
+
+    color:#94A3B8;
+
+}
+
+.input-group input:focus{
+
+    border-color:var(--primary);
+
+    box-shadow:
+    0 0 0 3px rgba(76,201,255,.15);
+
+}
+
+/* ==========================================================
+                        BUTTON
+========================================================== */
+
+.auth-btn{
+
+    width:100%;
+
+    padding:15px;
+
+    margin-top:10px;
+
+    border:none;
+
+    border-radius:14px;
+
+    background:
+    linear-gradient(
+    135deg,
+    var(--primary),
+    var(--secondary));
+
+    color:white;
+
+    font-size:17px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.auth-btn:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:
+    0 15px 30px rgba(76,201,255,.25);
+
+}
+
+/* ==========================================================
+                        LINK
+========================================================== */
+
+.auth-link{
+
+    margin-top:22px;
+
+    text-align:center;
+
+    color:var(--text-muted);
+
+    font-size:15px;
+
+}
+
+.auth-link .register-btn{
+
+    margin-left:8px;
+
+    background:none;
+
+    border:none;
+
+    color:var(--primary);
+
+    cursor:pointer;
+
+    font-size:15px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.auth-link .register-btn:hover{
+
+    color:white;
+
+}
+
+/* ==========================================================
+                    RESPONSIVE
+========================================================== */
+
+@media(max-width:768px){
+
+.auth-card{
+
+padding:35px 25px;
+
+}
+
+.auth-header h1{
+
+font-size:40px;
+
+}
+
+}
+
+@media(max-width:480px){
+
+.auth-card{
+
+padding:30px 20px;
+
+}
+
+.auth-header h1{
+
+font-size:34px;
+
+}
+
+.input-group input{
+
+padding:14px;
+
+}
+
+.auth-btn{
+
+padding:14px;
+
+}
+
+}
+
+/* ==========================================================
+                        NAVBAR
+========================================================== */
+
+.navbar{
+    width:100%;
+    position:sticky;
+    top:0;
+    z-index:1000;
+
+    backdrop-filter:blur(18px);
+
+    background:rgba(5,8,22,.75);
+
+    border-bottom:1px solid rgba(255,255,255,.08);
+}
+
+.nav-container{
+
+    max-width:1300px;
+
+    margin:auto;
+
+    padding:18px 8%;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+
+/* Logo */
+
+.logo{
+
+    font-size:32px;
+
+    font-weight:700;
+
+    cursor:pointer;
+
+    background:linear-gradient(
+    135deg,
+    var(--primary),
+    var(--secondary));
+     background-clip: text;  
+    -webkit-background-clip:text;
+
+    -webkit-text-fill-color:transparent;
+
+}
+
+/* Navigation */
+
+.nav-links{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:32px;
+
+}
+
+.nav-links a{
+
+    text-decoration:none;
+
+    color:var(--text-secondary);
+
+    font-size:16px;
+
+    font-weight:500;
+
+    position:relative;
+
+    transition:.3s;
+
+}
+
+/* Underline */
+
+.nav-links a::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    bottom:-6px;
+
+    width:0;
+
+    height:2px;
+
+    background:var(--primary);
+
+    transition:.3s;
+
+}
+
+.nav-links a:hover{
+
+    color:white;
+
+}
+
+.nav-links a:hover::after{
+
+    width:100%;
+
+}
+
+/* Active Page */
+
+.nav-links a.active{
+
+    color:var(--primary);
+
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.nav-container{
+
+flex-direction:column;
+
+gap:18px;
+
+padding:20px;
+
+}
+
+.nav-links{
+
+flex-wrap:wrap;
+
+justify-content:center;
+
+gap:18px;
+
+}
+
+.logo{
+
+font-size:28px;
+
+}
+
+}
+.nav-links a.active {
+    color: var(--primary);
+}
+
+.nav-links a.active::after {
+    width: 100%;
+}
+.logo {
+    text-decoration: none;
+}
+
+/* ==========================================================
+                        PROFILE PAGE
+========================================================== */
+
+.profile-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 80px 20px;
+    position: relative;
+    overflow: hidden;
+}
+
+/* ==========================================================
+                    BACKGROUND GLOW
+========================================================== */
+
+.profile-container::before {
+    content: "";
+    position: absolute;
+    width: 350px;
+    height: 350px;
+    top: -120px;
+    left: -120px;
+    background: rgba(76, 201, 255, 0.18);
+    border-radius: 50%;
+    filter: blur(120px);
+}
+
+.profile-container::after {
+    content: "";
+    position: absolute;
+    width: 320px;
+    height: 320px;
+    bottom: -120px;
+    right: -120px;
+    background: rgba(47, 107, 255, 0.18);
+    border-radius: 50%;
+    filter: blur(120px);
+}
+
+/* ==========================================================
+                        PROFILE CARD
+========================================================== */
+
+.profile-card {
+    width: 100%;
+    max-width: 520px;
+
+    padding: 45px;
+
+    text-align: center;
+
+    border-radius: 24px;
+
+    background: rgba(255,255,255,.05);
+
+    border: 1px solid rgba(255,255,255,.08);
+
+    backdrop-filter: blur(20px);
+
+    box-shadow: 0 20px 50px rgba(0,0,0,.35);
+
+    position: relative;
+    z-index: 2;
+}
+
+/* ==========================================================
+                        AVATAR
+========================================================== */
+
+.profile-avatar {
+    width: 100px;
+    height: 100px;
+
+    margin: 0 auto 25px;
+
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 45px;
+
+    background: linear-gradient(
+        135deg,
+        var(--primary),
+        var(--secondary)
+    );
+
+    color: white;
+
+    box-shadow: 0 15px 30px rgba(76,201,255,.25);
+}
+
+/* ==========================================================
+                        HEADER
+========================================================== */
+
+.profile-header {
+    margin-bottom: 35px;
+}
+
+.profile-header h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+
+    background: linear-gradient(
+        135deg,
+        var(--primary),
+        var(--secondary)
+    );
+     background-clip: text;  
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.profile-header p {
+    color: var(--text-muted);
+    font-size: 16px;
+}
+
+/* ==========================================================
+                    PROFILE INFORMATION
+========================================================== */
+
+.profile-info {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.info-item {
+    padding: 20px;
+
+    text-align: left;
+
+    border-radius: 18px;
+
+    background: rgba(255,255,255,.04);
+
+    border: 1px solid rgba(255,255,255,.08);
+
+    transition: .3s;
+}
+
+.info-item:hover {
+    transform: translateY(-4px);
+
+    border-color: var(--primary);
+
+    box-shadow: 0 15px 25px rgba(76,201,255,.12);
+}
+
+.info-item span {
+    display: block;
+
+    font-size: 14px;
+
+    color: var(--text-muted);
+
+    margin-bottom: 8px;
+}
+
+.info-item h3 {
+    font-size: 18px;
+
+    color: var(--text-primary);
+
+    word-break: break-word;
+}
+
+/* ==========================================================
+                        BUTTONS
+========================================================== */
+
+.profile-buttons {
+    margin-top: 35px;
+
+    display: flex;
+
+    gap: 15px;
+
+    justify-content: center;
+
+    flex-wrap: wrap;
+}
+
+.profile-buttons button {
+    flex: 1;
+    min-width: 180px;
+}
+
+/* Logout Button */
+
+.logout-btn {
+    padding: 15px;
+
+    border: none;
+
+    border-radius: 14px;
+
+    background: linear-gradient(
+        135deg,
+        #ef4444,
+        #dc2626
+    );
+
+    color: white;
+
+    font-size: 16px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: .3s;
+}
+
+.logout-btn:hover {
+    transform: translateY(-3px);
+
+    box-shadow: 0 15px 30px rgba(239,68,68,.25);
+}
+
+/* ==========================================================
+                        ANIMATION
+========================================================== */
+
+.profile-card {
+    animation: profileFade .8s ease;
+}
+
+@keyframes profileFade {
+
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+/* ==========================================================
+                        RESPONSIVE
+========================================================== */
+
+@media (max-width:768px) {
+
+    .profile-card {
+        padding: 35px 25px;
+    }
+
+    .profile-header h1 {
+        font-size: 34px;
+    }
+
+    .profile-buttons {
+        flex-direction: column;
+    }
+
+    .profile-buttons button {
+        width: 100%;
+    }
+
+}
+
+@media (max-width:480px) {
+
+    .profile-avatar {
+        width: 85px;
+        height: 85px;
+        font-size: 38px;
+    }
+
+    .profile-header h1 {
+        font-size: 30px;
+    }
+
+    .info-item {
+        padding: 18px;
+    }
+
+    .info-item h3 {
+        font-size: 16px;
+    }
+
+}
+
+/* ==========================================================
+                        DASHBOARD
+========================================================== */
+
+.dashboard {
+    min-height: 100vh;
+    padding: 100px 30px 50px;
+    position: relative;
+    overflow: hidden;
+}
+
+.dashboard-container {
+    max-width: 1400px;
+    margin: auto;
+    position: relative;
+    z-index: 2;
+}
+
+/* ==========================================================
+                    BACKGROUND GLOW
+========================================================== */
+
+.dashboard::before {
+    content: "";
+    position: absolute;
+    width: 350px;
+    height: 350px;
+    top: -120px;
+    left: -120px;
+    border-radius: 50%;
+    background: rgba(76, 201, 255, 0.15);
+    filter: blur(120px);
+}
+
+.dashboard::after {
+    content: "";
+    position: absolute;
+    width: 320px;
+    height: 320px;
+    bottom: -120px;
+    right: -120px;
+    border-radius: 50%;
+    background: rgba(47, 107, 255, 0.15);
+    filter: blur(120px);
+}
+
+/* ==========================================================
+                    DASHBOARD HEADER
+========================================================== */
+
+.dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.dashboard-header h1 {
+    font-size: 42px;
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.header-actions {
+    display: flex;
+    gap: 15px;
+}
+
+/* ==========================================================
+                    HEADER BUTTONS
+========================================================== */
+
+.profile-btn,
+.theme-btn {
+    padding: 12px 22px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 600;
+    transition: .3s;
+}
+
+.profile-btn {
+    color: white;
+    background: linear-gradient(135deg,
+            var(--primary),
+            var(--secondary));
+}
+
+.theme-btn {
+    color: white;
+    background: rgba(255,255,255,.08);
+    border: 1px solid rgba(255,255,255,.15);
+    backdrop-filter: blur(15px);
+}
+
+.profile-btn:hover,
+.theme-btn:hover {
+    transform: translateY(-3px);
+}
+
+/* ==========================================================
+                    STATS CARDS
+========================================================== */
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px,1fr));
+    gap: 25px;
+    margin-bottom: 40px;
+}
+
+.card {
+    padding: 30px;
+    border-radius: 20px;
+    background: rgba(255,255,255,.05);
+    border: 1px solid rgba(255,255,255,.08);
+    backdrop-filter: blur(18px);
+    transition: .3s;
+    text-align: center;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    border-color: var(--primary);
+    box-shadow: 0 20px 40px rgba(76,201,255,.12);
+}
+
+.card h3 {
+    color: var(--text-muted);
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+.card p {
+    color: var(--text-primary);
+    font-size: 34px;
+    font-weight: bold;
+}
+
+/* ==========================================================
+                        TASK FORM
+========================================================== */
+
+.task-form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    padding: 30px;
+    margin-bottom: 40px;
+    border-radius: 22px;
+    background: rgba(255,255,255,.05);
+    border: 1px solid rgba(255,255,255,.08);
+    backdrop-filter: blur(20px);
+}
+
+.task-form input,
+.task-form textarea {
+    width: 100%;
+    padding: 16px;
+    border: none;
+    outline: none;
+    border-radius: 14px;
+    font-size: 15px;
+    color: var(--text-primary);
+    background: rgba(255,255,255,.06);
+    border: 1px solid rgba(255,255,255,.08);
+}
+
+.task-form textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.task-form input::placeholder,
+.task-form textarea::placeholder {
+    color: var(--text-muted);
+}
+
+.task-form input:focus,
+.task-form textarea:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 15px rgba(76,201,255,.2);
+}
+
+.add-btn {
+    width: fit-content;
+    padding: 14px 30px;
+    border: none;
+    border-radius: 14px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    color: white;
+    background: linear-gradient(
+        135deg,
+        var(--primary),
+        var(--secondary)
+    );
+    transition: .3s;
+}
+
+.add-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 30px rgba(76,201,255,.25);
+}
+
+/*==========================================================
+                    FILTER SECTION
+==========================================================*/
+
+.filters {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+    margin-bottom: 40px;
+}
+
+.filters input,
+.filters select {
+    width: 100%;
+    padding: 14px 18px;
+    border: 1px solid rgba(255,255,255,.08);
+    border-radius: 14px;
+    outline: none;
+    font-size: 15px;
+    color: var(--text-primary);
+    background: rgba(255,255,255,.05);
+    backdrop-filter: blur(18px);
+    transition: .3s;
+}
+
+.filters input::placeholder{
+    color: var(--text-muted);
+}
+
+.filters input:focus,
+.filters select:focus{
+    border-color: var(--primary);
+    box-shadow: 0 0 18px rgba(76,201,255,.2);
+}
+
+.filters option{
+    background:#111827;
+    color:white;
+}
+
+/*==========================================================
+                DASHBOARD INFO
+==========================================================*/
+
+.dashboard-info{
+    display:grid;
+    grid-template-columns:2fr 1fr;
+    gap:30px;
+    margin-bottom:40px;
+    align-items:stretch;
+}
+
+/*==========================================================
+                    PIE CHART
+==========================================================*/
+
+.chart-box{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:30px;
+    border-radius:22px;
+    background:rgba(255,255,255,.05);
+    border:1px solid rgba(255,255,255,.08);
+    backdrop-filter:blur(20px);
+    transition:.3s;
+}
+
+.chart-box:hover{
+    transform:translateY(-5px);
+    border-color:var(--primary);
+    box-shadow:0 20px 45px rgba(76,201,255,.12);
+}
+
+/*==========================================================
+                    PROGRESS CARD
+==========================================================*/
+
+.progress-card{
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    gap:16px;
+    padding:30px;
+    border-radius:22px;
+    background:rgba(255,255,255,.05);
+    border:1px solid rgba(255,255,255,.08);
+    backdrop-filter:blur(20px);
+    transition:.3s;
+}
+
+.progress-card:hover{
+    transform:translateY(-5px);
+    border-color:var(--primary);
+    box-shadow:0 20px 45px rgba(76,201,255,.12);
+}
+
+.progress-card h3{
+    color:var(--text-muted);
+    font-size:20px;
+}
+
+.progress-card h1{
+    font-size:70px;
+    color:var(--primary);
+    font-weight:700;
+}
+
+.progress-card p{
+    font-size:16px;
+    color:var(--text-primary);
+}
+
+/*==========================================================
+                STATUS FILTER BUTTONS
+==========================================================*/
+
+.filter-buttons{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:16px;
+    margin-bottom:40px;
+}
+
+.filter-buttons button{
+    padding:12px 24px;
+    border:none;
+    border-radius:14px;
+    cursor:pointer;
+    font-size:15px;
+    font-weight:600;
+    color:white;
+    background:rgba(255,255,255,.08);
+    border:1px solid rgba(255,255,255,.08);
+    backdrop-filter:blur(18px);
+    transition:.3s;
+}
+
+.filter-buttons button:hover{
+    background:linear-gradient(
+        135deg,
+        var(--primary),
+        var(--secondary)
+    );
+    transform:translateY(-3px);
+}
+
+/*==========================================================
+                    TASK TITLE
+==========================================================*/
+
+.task-title{
+    margin-bottom:30px;
+    font-size:32px;
+    color:var(--text-primary);
+    text-align:center;
+}
+
+/*==========================================================
+                    EMPTY STATE
+==========================================================*/
+
+.empty-state{
+    padding:70px 30px;
+    text-align:center;
+    border-radius:24px;
+    background:rgba(255,255,255,.05);
+    border:1px solid rgba(255,255,255,.08);
+    backdrop-filter:blur(20px);
+}
+
+.empty-state h2{
+    font-size:70px;
+    margin-bottom:20px;
+}
+
+.empty-state h3{
+    font-size:30px;
+    color:var(--text-primary);
+    margin-bottom:12px;
+}
+
+.empty-state p{
+    color:var(--text-muted);
+    font-size:17px;
+}
+
+/*==========================================================
+                RESPONSIVE
+==========================================================*/
+
+@media(max-width:900px){
+
+.dashboard-info{
+    grid-template-columns:1fr;
+}
+
+.chart-box{
+    overflow-x:auto;
+}
+
+.progress-card h1{
+    font-size:55px;
+}
+
+}
+
+@media(max-width:600px){
+
+.filters{
+    grid-template-columns:1fr;
+}
+
+.filter-buttons{
+    flex-direction:column;
+}
+
+.filter-buttons button{
+    width:100%;
+}
+
+.task-title{
+    font-size:26px;
+}
+
+.progress-card h1{
+    font-size:46px;
+}
+
+}
+
+/*==========================================================
+                    FILTER SECTION
+==========================================================*/
+
+.filters {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+    margin-bottom: 40px;
+}
+
+.filters input,
+.filters select {
+    width: 100%;
+    padding: 14px 18px;
+    border: 1px solid rgba(255,255,255,.08);
+    border-radius: 14px;
+    outline: none;
+    font-size: 15px;
+    color: var(--text-primary);
+    background: rgba(255,255,255,.05);
+    backdrop-filter: blur(18px);
+    transition: .3s;
+}
+
+.filters input::placeholder{
+    color: var(--text-muted);
+}
+
+.filters input:focus,
+.filters select:focus{
+    border-color: var(--primary);
+    box-shadow: 0 0 18px rgba(76,201,255,.2);
+}
+
+.filters option{
+    background:#111827;
+    color:white;
+}
+
+/*==========================================================
+                DASHBOARD INFO
+==========================================================*/
+
+.dashboard-info{
+    display:grid;
+    grid-template-columns:2fr 1fr;
+    gap:30px;
+    margin-bottom:40px;
+    align-items:stretch;
+}
+
+/*==========================================================
+                    PIE CHART
+==========================================================*/
+
+.chart-box{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:30px;
+    border-radius:22px;
+    background:rgba(255,255,255,.05);
+    border:1px solid rgba(255,255,255,.08);
+    backdrop-filter:blur(20px);
+    transition:.3s;
+}
+
+.chart-box:hover{
+    transform:translateY(-5px);
+    border-color:var(--primary);
+    box-shadow:0 20px 45px rgba(76,201,255,.12);
+}
+
+/*==========================================================
+                    PROGRESS CARD
+==========================================================*/
+
+.progress-card{
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    gap:16px;
+    padding:30px;
+    border-radius:22px;
+    background:rgba(255,255,255,.05);
+    border:1px solid rgba(255,255,255,.08);
+    backdrop-filter:blur(20px);
+    transition:.3s;
+}
+
+.progress-card:hover{
+    transform:translateY(-5px);
+    border-color:var(--primary);
+    box-shadow:0 20px 45px rgba(76,201,255,.12);
+}
+
+.progress-card h3{
+    color:var(--text-muted);
+    font-size:20px;
+}
+
+.progress-card h1{
+    font-size:70px;
+    color:var(--primary);
+    font-weight:700;
+}
+
+.progress-card p{
+    font-size:16px;
+    color:var(--text-primary);
+}
+
+/*==========================================================
+                STATUS FILTER BUTTONS
+==========================================================*/
+
+.filter-buttons{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:16px;
+    margin-bottom:40px;
+}
+
+.filter-buttons button{
+    padding:12px 24px;
+    border:none;
+    border-radius:14px;
+    cursor:pointer;
+    font-size:15px;
+    font-weight:600;
+    color:white;
+    background:rgba(255,255,255,.08);
+    border:1px solid rgba(255,255,255,.08);
+    backdrop-filter:blur(18px);
+    transition:.3s;
+}
+
+.filter-buttons button:hover{
+    background:linear-gradient(
+        135deg,
+        var(--primary),
+        var(--secondary)
+    );
+    transform:translateY(-3px);
+}
+
+/*==========================================================
+                    TASK TITLE
+==========================================================*/
+
+.task-title{
+    margin-bottom:30px;
+    font-size:32px;
+    color:var(--text-primary);
+    text-align:center;
+}
+
+/*==========================================================
+                    EMPTY STATE
+==========================================================*/
+
+.empty-state{
+    padding:70px 30px;
+    text-align:center;
+    border-radius:24px;
+    background:rgba(255,255,255,.05);
+    border:1px solid rgba(255,255,255,.08);
+    backdrop-filter:blur(20px);
+}
+
+.empty-state h2{
+    font-size:70px;
+    margin-bottom:20px;
+}
+
+.empty-state h3{
+    font-size:30px;
+    color:var(--text-primary);
+    margin-bottom:12px;
+}
+
+.empty-state p{
+    color:var(--text-muted);
+    font-size:17px;
+}
+
+/*==========================================================
+                RESPONSIVE
+==========================================================*/
+
+@media(max-width:900px){
+
+.dashboard-info{
+    grid-template-columns:1fr;
+}
+
+.chart-box{
+    overflow-x:auto;
+}
+
+.progress-card h1{
+    font-size:55px;
+}
+
+}
+
+@media(max-width:600px){
+
+.filters{
+    grid-template-columns:1fr;
+}
+
+.filter-buttons{
+    flex-direction:column;
+}
+
+.filter-buttons button{
+    width:100%;
+}
+
+.task-title{
+    font-size:26px;
+}
+
+.progress-card h1{
+    font-size:46px;
+}
+
+}
+/*==========================================================
+                    LIGHT & DARK MODE
+==========================================================*/
+
+.dark {
+    background: linear-gradient(135deg, #050816, #0f172a);
+    color: #ffffff;
+}
+
+.light {
+    background: #f5f7fb;
+    color: #1e293b;
+}
+
+.light .card,
+.light .task-card,
+.light .task-form,
+.light .chart-box,
+.light .progress-card,
+.light .empty-state,
+.light .filters input,
+.light .filters select {
+    background: rgba(255,255,255,.85);
+    color: #1e293b;
+    border: 1px solid rgba(0,0,0,.08);
+}
+
+.light .task-card p,
+.light .progress-card p,
+.light .card h3 {
+    color: #64748b;
+}
+
+.light .task-card h3,
+.light .dashboard-header h1,
+.light .task-title {
+    color: #0f172a;
+}
+
+/*==========================================================
+                    SMOOTH ANIMATIONS
+==========================================================*/
+
+@keyframes fadeUp {
+
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+.dashboard-container>* {
+    animation: fadeUp .7s ease;
+}
+
+/*==========================================================
+                    BUTTON EFFECT
+==========================================================*/
+
+button:active {
+    transform: scale(.97);
+}
+
+/*==========================================================
+                    INPUT EFFECT
+==========================================================*/
+
+input,
+textarea,
+select {
+    transition: .3s;
+}
+
+input:hover,
+textarea:hover,
+select:hover {
+    border-color: var(--primary);
+}
+
+/*==========================================================
+                    SCROLLBAR
+==========================================================*/
+
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #08111f;
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(
+        var(--primary),
+        var(--secondary)
+    );
+    border-radius: 30px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #4CC9FF;
+}
+
+/*==========================================================
+                    TEXT SELECTION
+==========================================================*/
+
+::selection {
+    background: var(--primary);
+    color: white;
+}
+
+/*==========================================================
+                    RESPONSIVE
+==========================================================*/
+
+@media (max-width:1200px){
+
+.dashboard{
+    padding:90px 20px 40px;
+}
+
+}
+
+@media (max-width:768px){
+
+.dashboard-header{
+    flex-direction:column;
+    align-items:flex-start;
+}
+
+.header-actions{
+    width:100%;
+    flex-wrap:wrap;
+}
+
+.profile-btn,
+.theme-btn{
+    flex:1;
+}
+
+.stats{
+    grid-template-columns:1fr;
+}
+
+}
+
+@media (max-width:480px){
+
+.dashboard{
+    padding:80px 15px 30px;
+}
+
+.task-form{
+    padding:20px;
+}
+
+.card{
+    padding:20px;
+}
+
+.progress-card h1{
+    font-size:40px;
+}
+
+.task-title{
+    font-size:24px;
+}
+
+}
+/* ==========================================
+   TASK GRID
+========================================== */
+
+.task-title{
+    font-size:2rem;
+    color:#fff;
+    margin:40px 0 20px;
+    text-align:center;
+    font-weight:700;
+}
+
+.task-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(340px,1fr));
+    gap:30px;
+}
+
+/* ==========================================
+   TASK CARD
+========================================== */
+
+.task-card{
+    background:rgba(255,255,255,.06);
+    backdrop-filter:blur(18px);
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:20px;
+    padding:25px;
+    transition:.35s ease;
+    box-shadow:0 10px 25px rgba(0,0,0,.25);
+}
+
+.task-card:hover{
+    transform:translateY(-8px);
+    border-color:#4CC9FF;
+    box-shadow:0 15px 40px rgba(76,201,255,.2);
+}
+
+.task-card h3{
+    color:#fff;
+    font-size:1.35rem;
+    margin-bottom:15px;
+    font-weight:700;
+}
+
+/* ==========================================
+   DESCRIPTION
+========================================== */
+
+.task-description{
+    color:#cbd5e1;
+    line-height:1.7;
+    margin-bottom:18px;
+    font-size:.95rem;
+}
+
+/* ==========================================
+   STATUS
+========================================== */
+
+.status{
+    display:inline-flex;
+    align-items:center;
+    padding:8px 18px;
+    border-radius:30px;
+    font-size:.85rem;
+    font-weight:600;
+    margin-bottom:18px;
+}
+
+.status.completed{
+    background:rgba(34,197,94,.15);
+    color:#22c55e;
+    border:1px solid rgba(34,197,94,.3);
+}
+
+.status.pending{
+    background:rgba(239,68,68,.15);
+    color:#ef4444;
+    border:1px solid rgba(239,68,68,.3);
+}
+
+/* ==========================================
+   CATEGORY & PRIORITY
+========================================== */
+
+.task-tags{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+    margin-bottom:18px;
+}
+
+.task-tags span{
+    background:rgba(76,201,255,.12);
+    color:#4CC9FF;
+    border:1px solid rgba(76,201,255,.25);
+    padding:8px 15px;
+    border-radius:30px;
+    font-size:.82rem;
+    font-weight:600;
+}
+
+/* ==========================================
+   OVERDUE BADGE
+========================================== */
+
+.overdue-badge{
+    display:inline-block;
+    margin-bottom:18px;
+}
+
+.overdue-badge p{
+    display:inline-block;
+    padding:8px 16px;
+    background:#ef4444;
+    color:#fff;
+    border-radius:30px;
+    font-size:.82rem;
+    font-weight:600;
+}
+
+/* ==========================================
+   DATES
+========================================== */
+
+.task-dates{
+    border-top:1px solid rgba(255,255,255,.08);
+    margin-top:15px;
+    padding-top:15px;
+}
+
+.task-dates p{
+    color:#94a3b8;
+    font-size:.88rem;
+    margin:8px 0;
+}
+
+/* ==========================================
+   ACTION BUTTONS
+========================================== */
+
+.task-actions{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:12px;
+    margin-top:22px;
+}
+
+.task-actions button{
+    border:none;
+    border-radius:12px;
+    padding:12px;
+    color:#fff;
+    cursor:pointer;
+    font-size:.9rem;
+    font-weight:600;
+    transition:.3s;
+}
+
+.task-actions button:hover{
+    transform:translateY(-3px);
+}
+
+/* Pin */
+
+.pin-btn{
+    background:#3b82f6;
+}
+
+.pin-btn:hover{
+    background:#2563eb;
+}
+
+/* Complete */
+
+.complete-btn{
+    background:#22c55e;
+}
+
+.complete-btn:hover{
+    background:#16a34a;
+}
+
+/* Edit */
+
+.edit-btn{
+    background:#f59e0b;
+}
+
+.edit-btn:hover{
+    background:#d97706;
+}
+
+/* Delete */
+
+.delete-btn{
+    background:#ef4444;
+}
+
+.delete-btn:hover{
+    background:#dc2626;
+}
+
+/* ==========================================
+   EMPTY STATE
+========================================== */
+
+.empty-state{
+    grid-column:1/-1;
+    padding:80px 20px;
+    text-align:center;
+    border:2px dashed rgba(255,255,255,.1);
+    border-radius:20px;
+    background:rgba(255,255,255,.03);
+}
+
+.empty-state h2{
+    font-size:4rem;
+    margin-bottom:15px;
+}
+
+.empty-state h3{
+    color:#fff;
+    font-size:1.8rem;
+    margin-bottom:10px;
+}
+
+.empty-state p{
+    color:#94a3b8;
+}
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media(max-width:768px){
+
+.task-grid{
+    grid-template-columns:1fr;
+}
+
+.task-actions{
+    grid-template-columns:1fr;
+}
+
+.task-card{
+    padding:20px;
+}
+
+.task-title{
+    font-size:1.7rem;
+}
+
+}
+
